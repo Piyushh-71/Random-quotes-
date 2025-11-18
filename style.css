@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+main {
+  background-color: #242424;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main button {
+  position: relative;
+  z-index: 9;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  padding: 15px 20px;
+  font-size: 30px;
+  background-color: #000000;
+  color: aliceblue;
+  transition: all ease 0.7s;
+}
+main button:active {
+  scale: 0.95;
+  background-color: #6fcbf9;
+  color: #000;
+}/*# sourceMappingURL=style.css.map */
